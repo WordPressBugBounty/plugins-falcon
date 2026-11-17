@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'elightup/falcon',
-        'pretty_version' => '2.12.1',
-        'version' => '2.12.1.0',
-        'reference' => '4a18df30d4d4aa7065964db7fca6fd1f69fd1459',
+        'pretty_version' => '2.12.2',
+        'version' => '2.12.2.0',
+        'reference' => 'd3d54a42c6dbf6e8c9ec19f241f77321d54223ff',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'elightup/falcon' => array(
-            'pretty_version' => '2.12.1',
-            'version' => '2.12.1.0',
-            'reference' => '4a18df30d4d4aa7065964db7fca6fd1f69fd1459',
+            'pretty_version' => '2.12.2',
+            'version' => '2.12.2.0',
+            'reference' => 'd3d54a42c6dbf6e8c9ec19f241f77321d54223ff',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
