@@ -1,6 +1,7 @@
 <?php
 namespace Falcon;
 
+use WP_Error;
 use WP_Query;
 
 class General extends Base {
@@ -21,6 +22,7 @@ class General extends Base {
 		'maintenance_mode',
 		'no_ai_features',
 		'no_block_patterns',
+		'no_random_redirect',
 	];
 
 	public function no_gutenberg() {
@@ -109,6 +111,10 @@ class General extends Base {
 		remove_theme_support( 'core-block-patterns' );
 	}
 
+	public function no_random_redirect(): void {
+		add_filter( 'wp_enable_random_content_redirect', '__return_false' );
+	}
+
 	/**
 	 * Remove pings to the website itself.
 	 * @link http://wordpress.stackexchange.com/a/1852
@@ -157,6 +163,11 @@ class General extends Base {
 			unset( $fields['url'] );
 			return $fields;
 		} );
+
+		// The form has no website field. Thus, a request with this field comes from a bot.
+		add_filter( 'pre_comment_approved', fn( $approved ) => ! is_admin() && ! empty( $_POST['url'] )
+			? new WP_Error( 'comment_spam', __( 'Your comment is detected as spam.', 'falcon' ), 429 )
+			: $approved );
 	}
 
 	public function no_texturize() {

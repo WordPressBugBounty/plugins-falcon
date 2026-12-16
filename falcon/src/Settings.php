@@ -275,6 +275,7 @@ class Settings {
 			'cache',
 			'no_ai_features',
 			'no_block_patterns',
+			'no_random_redirect',
 		];
 
 		return null === $data ? ! in_array( $name, $default_disabled, true ) : in_array( $name, $data['features'] ?? [], true );

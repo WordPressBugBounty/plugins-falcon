@@ -2,8 +2,8 @@
 Contributors: elightup, rilwis, truongwp, paracetamol27
 Tags: optimize, performance, speed, tweaks, admin
 Requires at least: 6.7
-Tested up to: 7.1
-Stable tag: 2.13.0
+Tested up to: 7.2
+Stable tag: 2.14.0
 Requires PHP: 7.4
 License: GPLv2 or later
 
@@ -93,6 +93,7 @@ Control the editor, comments, media, and publishing behavior.
 **[Publishing](https://wpfalcon.pro/features/content/publishing/)**
 
 - Limit front-end search to posts only
+- Disable the random post URL (`/random/`)
 - Disable self pingbacks
 
 #### [System](https://wpfalcon.pro/features/system/)
@@ -145,6 +146,11 @@ Please report security bugs found in the source code of the Falcon – WordPress
 == Screenshots ==
 
 == Changelog ==
+
+= 2.14.0 - 2026-12-16 =
+
+- Add option to disable the random post URL (`/random/`) added in WordPress 7.2
+- Improve comment spam protection: block comments using your site's email domain, block bots that send a website URL when the website field is removed, and use a signed, time-limited token
 
 = 2.13.0 - 2026-11-27 =
 
